@@ -1,0 +1,6 @@
+{
+  "name": "HirePulse AI",
+  "description": "Local ML-powered CV shortlister using TF-IDF, Multinomial Logistic Regression, and Ridge Regression trained on labeled recruitment data (zero external API required), plus standalone Python scikit-learn & Streamlit scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
